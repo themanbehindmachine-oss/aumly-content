@@ -1,0 +1,43 @@
+{
+ "packs": [
+  {
+   "id": "daily-reflections",
+   "type": "devotional",
+   "version": 1,
+   "language": "both",
+   "title": "Daily Reflections",
+   "title_hi": "दैनिक चिंतन",
+   "description": "One short reflection a day, in Hindi and English, drawn from the teachings of the scriptures.",
+   "description_hi": "शास्त्रों की शिक्षाओं से प्रेरित, हर दिन एक छोटा चिंतन, हिंदी और अंग्रेज़ी में।",
+   "url": "packs/daily-reflections.json",
+   "bytes": 25239,
+   "license": "Original text"
+  },
+  {
+   "id": "prayers-mantras",
+   "type": "collection",
+   "version": 1,
+   "language": "both",
+   "title": "Prayers & Mantras",
+   "title_hi": "प्रार्थनाएँ और मंत्र",
+   "description": "Well-known mantras and prayers in Sanskrit, with their meaning in Hindi and English.",
+   "description_hi": "प्रसिद्ध मंत्र और प्रार्थनाएँ संस्कृत में, हिंदी और अंग्रेज़ी में अर्थ सहित।",
+   "url": "packs/prayers-mantras.json",
+   "bytes": 12891,
+   "license": "Traditional texts; explanations are original"
+  },
+  {
+   "id": "sample-reflections",
+   "type": "devotional",
+   "version": 2,
+   "language": "both",
+   "title": "Sample: daily reflections (test)",
+   "title_hi": "नमूना: दैनिक चिंतन (परीक्षण)",
+   "description": "Seven short test readings.",
+   "description_hi": "सात छोटे परीक्षण चिंतन।",
+   "url": "packs/sample-reflections.json",
+   "bytes": 4316,
+   "license": "Original text"
+  }
+ ]
+}

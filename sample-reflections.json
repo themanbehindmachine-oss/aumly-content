@@ -1,0 +1,65 @@
+{
+ "id": "sample-reflections",
+ "type": "devotional",
+ "version": 1,
+ "language": "both",
+ "title": "Sample: daily reflections (test)",
+ "title_hi": "नमूना: दैनिक चिंतन (परीक्षण)",
+ "license": "Original text",
+ "attribution": "",
+ "entries": [
+  {
+   "id": "e1",
+   "body": "Give today’s work your full attention. We do not fully control the result, but we do control the effort. When the mind is free of worry about the outcome, the work itself improves.",
+   "title": "Do your work, release the worry",
+   "title_hi": "कर्म करें, फल की चिंता छोड़ें",
+   "body_hi": "आज का काम पूरे मन से कीजिए। परिणाम पर हमारा पूरा अधिकार नहीं होता, पर प्रयास पर होता है। जब मन फल की चिंता से हल्का होता है, तब काम भी अच्छा होता है।",
+   "ref": "Bhagavad Gita 2.47"
+  },
+  {
+   "id": "e2",
+   "body": "Pause for three slow breaths. With each exhale, let the tension loosen. A quiet mind sees the right choice more clearly.",
+   "title": "Peace begins with the breath",
+   "title_hi": "शांति साँस से शुरू होती है",
+   "body_hi": "थोड़ी देर रुककर तीन गहरी साँसें लीजिए। हर साँस छोड़ते हुए मन के तनाव को ढीला होने दीजिए। शांत मन में ही उचित निर्णय स्पष्ट दिखता है।"
+  },
+  {
+   "id": "e3",
+   "body": "Name three things you are grateful for today, however small. Gratitude shows the mind what we already have.",
+   "title": "Gratitude",
+   "title_hi": "कृतज्ञता",
+   "body_hi": "आज तीन ऐसी बातें याद कीजिए जिनके लिए आप आभारी हैं, चाहे वे कितनी भी छोटी हों। कृतज्ञता मन को वह दिखाती है जो पहले से हमारे पास है।"
+  },
+  {
+   "id": "e4",
+   "body": "Like heat and cold, joy and sorrow come and go. Learn to bear them steadily. This hard time will pass too.",
+   "title": "Joy and sorrow come and go",
+   "title_hi": "सुख-दुख आते-जाते हैं",
+   "body_hi": "सर्दी-गर्मी की तरह सुख और दुख भी आते और जाते हैं। उन्हें सहना और स्थिर रहना सीखिए। यह कठिन समय भी बीतेगा।",
+   "ref": "Bhagavad Gita 2.14"
+  },
+  {
+   "id": "e5",
+   "body": "We are our own friend and our own adversary. Be kind to yourself today, and take one step forward.",
+   "title": "Lift yourself up",
+   "title_hi": "स्वयं को ऊपर उठाइए",
+   "body_hi": "हम स्वयं ही अपने मित्र हैं और स्वयं ही अपने शत्रु। आज अपने प्रति दयालु होइए, और स्वयं को एक कदम आगे बढ़ाइए।",
+   "ref": "Bhagavad Gita 6.5"
+  },
+  {
+   "id": "e6",
+   "body": "Be especially kind and patient with one person today, asking nothing in return.",
+   "title": "Kindness to all",
+   "title_hi": "सबके प्रति करुणा",
+   "body_hi": "आज किसी एक व्यक्ति के प्रति विशेष रूप से दयालु और धैर्यवान रहिए, बिना कुछ वापस माँगे।",
+   "ref": "Bhagavad Gita 12.13"
+  },
+  {
+   "id": "e7",
+   "body": "Quietly help someone in a small way. Service makes the heart humble and light.",
+   "title": "Service",
+   "title_hi": "सेवा",
+   "body_hi": "बिना दिखावे के किसी की छोटी-सी सहायता कीजिए। सेवा से मन विनम्र और हल्का हो जाता है।"
+  }
+ ]
+}

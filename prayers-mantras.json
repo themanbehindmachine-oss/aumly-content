@@ -1,0 +1,116 @@
+{
+ "id": "prayers-mantras",
+ "type": "collection",
+ "version": 1,
+ "language": "both",
+ "title": "Prayers & Mantras",
+ "title_hi": "प्रार्थनाएँ और मंत्र",
+ "license": "Traditional texts; explanations are original",
+ "attribution": "",
+ "entries": [
+  {
+   "id": "e1",
+   "body": "We meditate on the radiant, life-giving light of the Divine. May it inspire our understanding and guide it rightly.",
+   "title": "Gayatri Mantra",
+   "title_hi": "गायत्री मंत्र",
+   "body_hi": "हम उस परम तेजस्वी, जीवन देने वाले दिव्य प्रकाश का ध्यान करते हैं। वह हमारी बुद्धि को सही दिशा में प्रेरित करे।",
+   "sanskrit": "ॐ भूर्भुवः स्वः । तत्सवितुर्वरेण्यं । भर्गो देवस्य धीमहि । धियो यो नः प्रचोदयात् ॥"
+  },
+  {
+   "id": "e2",
+   "body": "We worship the three-eyed Lord, fragrant and nourishing. As a ripe cucumber slips easily from its vine, may we be freed from the bonds of fear and death, and led toward immortality.",
+   "title": "Mahamrityunjaya Mantra",
+   "title_hi": "महामृत्युंजय मंत्र",
+   "body_hi": "हम तीन नेत्रों वाले शिव की उपासना करते हैं, जो सुगंध और पोषण देने वाले हैं। जैसे पका हुआ खीरा सहज ही बेल से अलग हो जाता है, वैसे ही हमें भय और मृत्यु के बंधन से मुक्त करें और अमृत की ओर ले चलें।",
+   "sanskrit": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात् ॥"
+  },
+  {
+   "id": "e3",
+   "body": "May we be protected together and nourished together. May we work together with strength. May our learning be bright, and may we never bear ill will toward each other. Peace, peace, peace.",
+   "title": "Saha Navavatu (a peace prayer)",
+   "title_hi": "सह नाववतु (शांति मंत्र)",
+   "body_hi": "ईश्वर हम दोनों, गुरु और शिष्य, की साथ-साथ रक्षा करें और साथ-साथ पोषण दें। हम मिलकर शक्ति से कार्य करें। हमारा अध्ययन तेजस्वी हो और हम आपस में कभी द्वेष न करें। शांति, शांति, शांति।",
+   "sanskrit": "ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्विनावधीतमस्तु मा विद्विषावहै । ॐ शान्तिः शान्तिः शान्तिः ॥"
+  },
+  {
+   "id": "e4",
+   "body": "Lead me from untruth to truth, from darkness to light, from death to immortality. Peace, peace, peace.",
+   "title": "Asato Ma Sadgamaya",
+   "title_hi": "असतो मा सद्गमय",
+   "body_hi": "मुझे असत्य से सत्य की ओर, अंधकार से प्रकाश की ओर, और मृत्यु से अमरता की ओर ले चलिए। शांति, शांति, शांति।",
+   "sanskrit": "ॐ असतो मा सद्गमय । तमसो मा ज्योतिर्गमय । मृत्योर्मा अमृतं गमय । ॐ शान्तिः शान्तिः शान्तिः ॥"
+  },
+  {
+   "id": "e5",
+   "body": "That is whole, this is whole. From the whole, the whole arises; take the whole from the whole, and the whole remains. Peace, peace, peace.",
+   "title": "Purnamadah (the mantra of wholeness)",
+   "title_hi": "पूर्णमदः (पूर्णता का मंत्र)",
+   "body_hi": "वह पूर्ण है, यह भी पूर्ण है। पूर्ण से पूर्ण ही प्रकट होता है, और पूर्ण में से पूर्ण को निकाल लेने पर भी पूर्ण ही शेष रहता है। शांति, शांति, शांति।",
+   "sanskrit": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते । पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥ ॐ शान्तिः शान्तिः शान्तिः ॥"
+  },
+  {
+   "id": "e6",
+   "body": "May all be happy, may all be free from illness. May all see what is good, and may no one suffer.",
+   "title": "Sarve Bhavantu Sukhinah",
+   "title_hi": "सर्वे भवन्तु सुखिनः",
+   "body_hi": "सब सुखी हों, सब निरोग हों। सब शुभ देखें और कोई भी दुख का भागी न बने।",
+   "sanskrit": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः । सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत् ॥"
+  },
+  {
+   "id": "e7",
+   "body": "O Lord with the curved trunk and mighty form, radiant as a million suns, make all my undertakings free of obstacles, always.",
+   "title": "Ganesha Prayer",
+   "title_hi": "गणेश वंदना",
+   "body_hi": "हे वक्रतुंड, विशाल देह वाले और करोड़ों सूर्यों के समान तेजस्वी देव, मेरे सभी कार्यों को सदा विघ्नरहित कीजिए।",
+   "sanskrit": "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ । निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+  },
+  {
+   "id": "e8",
+   "body": "Salutations to Saraswati, giver of boons, fulfiller of wishes. As I begin my studies, may I always succeed.",
+   "title": "Saraswati Prayer",
+   "title_hi": "सरस्वती वंदना",
+   "body_hi": "हे वर देने वाली, इच्छाओं को पूर्ण करने वाली सरस्वती, आपको नमस्कार। मैं विद्या का आरंभ करने जा रहा हूँ; मुझे सदा सफलता मिले।",
+   "sanskrit": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि । विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥"
+  },
+  {
+   "id": "e9",
+   "body": "The teacher is Brahma, the teacher is Vishnu, the teacher is Maheshwara. The teacher is the Supreme Reality itself; salutations to that revered teacher.",
+   "title": "Guru Prayer",
+   "title_hi": "गुरु वंदना",
+   "body_hi": "गुरु ही ब्रह्मा हैं, गुरु ही विष्णु हैं, गुरु ही महेश्वर हैं। गुरु साक्षात् परब्रह्म हैं; उन श्री गुरु को नमस्कार।",
+   "sanskrit": "गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः । गुरुः साक्षात् परं ब्रह्म तस्मै श्रीगुरवे नमः ॥"
+  },
+  {
+   "id": "e10",
+   "body": "I bow to Shiva, the auspicious one. It is a mantra of surrender and calm, repeated quietly with a settled mind.",
+   "title": "Om Namah Shivaya",
+   "title_hi": "ॐ नमः शिवाय",
+   "body_hi": "मैं मंगलकारी शिव को प्रणाम करता हूँ। यह समर्पण और शांति का मंत्र है, जिसे शांत मन से दोहराया जाता है।",
+   "sanskrit": "ॐ नमः शिवाय ॥"
+  },
+  {
+   "id": "e11",
+   "body": "Lakshmi is said to dwell at the tips of the fingers, Saraswati in the middle of the palm, and Govinda at its base. So look at your palms in the morning, as a reminder to do today’s work with your own hands, with care.",
+   "title": "Morning palm-viewing verse",
+   "title_hi": "प्रातः करदर्शन",
+   "body_hi": "हथेली के अग्र भाग में लक्ष्मी, मध्य में सरस्वती और मूल में गोविंद का वास माना गया है। इसलिए प्रातःकाल अपनी हथेलियों को देखिए: यह याद दिलाता है कि आज का हर काम हाथों से, श्रद्धा से किया जाए।",
+   "sanskrit": "कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती । करमूले तु गोविन्दः प्रभाते करदर्शनम् ॥"
+  },
+  {
+   "id": "e12",
+   "body": "I bow my head to Hanuman, swift as the mind and fast as the wind, master of the senses, foremost among the wise, son of the Wind, chief of the vanara host, messenger of Rama.",
+   "title": "Hanuman Dhyana",
+   "title_hi": "हनुमान ध्यान",
+   "body_hi": "जो मन के समान तीव्र और पवन के समान वेगवान हैं, जिन्होंने इंद्रियों को जीत लिया है, जो बुद्धिमानों में श्रेष्ठ हैं, उन वायुपुत्र, वानर सेना के प्रमुख, श्रीराम के दूत हनुमान को मैं सिर झुकाकर प्रणाम करता हूँ।",
+   "sanskrit": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् । वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शिरसा नमामि ॥"
+  },
+  {
+   "id": "e13",
+   "body": "I bow to Vishnu, peaceful in form, reclining on the serpent, lotus-navelled, lord of the gods, support of the universe, vast as the sky, cloud-coloured and fair of limb, consort of Lakshmi, lotus-eyed, reached by yogis in meditation, remover of the fear of worldly existence, sole lord of all worlds.",
+   "title": "Shantakaram (Vishnu Dhyana)",
+   "title_hi": "शान्ताकारं (विष्णु ध्यान)",
+   "body_hi": "जो शांत स्वरूप हैं, शेषनाग पर शयन करते हैं, जिनकी नाभि में कमल है, जो देवताओं के स्वामी और विश्व के आधार हैं, आकाश के समान व्यापक हैं, मेघ जैसे वर्ण और सुंदर अंगों वाले हैं, लक्ष्मी के पति, कमल-नयन हैं, योगियों के ध्यान में पहुँचने योग्य हैं, संसार के भय को हरने वाले और समस्त लोकों के एकमात्र स्वामी हैं, उन विष्णु को मैं प्रणाम करता हूँ।",
+   "sanskrit": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम् । लक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यं वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥"
+  }
+ ]
+}
