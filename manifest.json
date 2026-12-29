@@ -25,19 +25,6 @@
    "url": "packs/prayers-mantras.json",
    "bytes": 12891,
    "license": "Traditional texts; explanations are original"
-  },
-  {
-   "id": "sample-reflections",
-   "type": "devotional",
-   "version": 2,
-   "language": "both",
-   "title": "Sample: daily reflections (test)",
-   "title_hi": "नमूना: दैनिक चिंतन (परीक्षण)",
-   "description": "Seven short test readings.",
-   "description_hi": "सात छोटे परीक्षण चिंतन।",
-   "url": "packs/sample-reflections.json",
-   "bytes": 4316,
-   "license": "Original text"
   }
  ]
 }
